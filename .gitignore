@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.vercel/
+
+# Local env files - keep only .env.example in version control
+.env
+.env.local
+.env.*.local
+
+# Tooling caches
+.vite/
+*.local
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
