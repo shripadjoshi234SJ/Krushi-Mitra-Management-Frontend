@@ -17,3 +17,5 @@ dist/
 # OS / editor noise
 .DS_Store
 Thumbs.db
+# TypeScript incremental build cache
+*.tsbuildinfo
